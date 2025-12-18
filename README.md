@@ -1,4 +1,5 @@
-# 🛍️ Retail Agent - AI-Powered Shopping Assistant
+# 🛍️ Retail Agent - Agentic AI for Conversational Omnichannel Commerce
+<img width="1920" height="1080" alt="Retail Agent" src="https://github.com/user-attachments/assets/fd534426-d58c-4737-9e47-7c49520f62a4" />
 
 [![Python Version](https://img.shields.io/badge/python-3.13%2B-blue.svg)](https://www.python.org/downloads/)
 [![CrewAI](https://img.shields.io/badge/CrewAI-1.7.1%2B-orange.svg)](https://github.com/joaomdmoura/crewAI)
